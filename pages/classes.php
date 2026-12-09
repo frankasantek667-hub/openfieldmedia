@@ -1,0 +1,3 @@
+<section class="sec"><div class="wrap"><h1>Cooking Classes</h1><p class="lead">Live online classes in small groups, with recordings and printable recipes included.</p><div class="grid3">
+<?php foreach ($CLASSES as $c): ?><article class="card"><div class="img"><?= photo($c[0],$c[1]) ?></div><div class="pad"><h3><?= e($c[1]) ?></h3><p><?= e($c[2]) ?></p><p class="meta"><?= e($c[3]) ?></p><p><b><?= e($c[4]) ?></b> per session</p><a class="btn" href="/contact?subject=<?= urlencode($c[1]) ?>">Reserve a seat</a></div></article><?php endforeach; ?></div>
+<p class="meta">Class cancellations and refunds are explained in our <a href="/refund-policy">Refund Policy</a>.</p></div></section>

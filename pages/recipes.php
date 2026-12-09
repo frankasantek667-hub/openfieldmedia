@@ -1,0 +1,2 @@
+<section class="sec"><div class="wrap"><h1>Recipes</h1><p class="lead">Simple, tested and full of flavor. Each recipe lists prep and cook times up front.</p><div class="grid3">
+<?php foreach ($RECIPES as $r): ?><article class="card"><div class="img"><?= photo($r[0],$r[1]) ?></div><div class="pad"><small><?= e($r[2]) ?></small><h3><?= e($r[1]) ?></h3><p><?= e($r[4]) ?></p><p class="meta"><?= e($r[3]) ?></p></div></article><?php endforeach; ?></div></div></section>

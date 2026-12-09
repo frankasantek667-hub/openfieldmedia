@@ -1,0 +1,3 @@
+<section class="sec"><div class="wrap"><h1>Ebooks</h1><p class="lead">Instant PDF download. Readable on tablets, phones and computers, and easy to print in large type.</p><div class="grid4">
+<?php foreach ($EBOOKS as $b): ?><article class="card"><div class="img"><?= photo($b[0],$b[1]) ?></div><div class="pad"><h3><?= e($b[1]) ?></h3><p><?= e($b[2]) ?></p><p><b><?= $b[3] ?></b></p><a class="btn" href="/contact?subject=<?= urlencode($b[1]) ?>">Order</a></div></article><?php endforeach; ?></div>
+<p class="meta">All ebooks are covered by our <a href="/refund-policy">14-day refund policy</a>.</p></div></section>
